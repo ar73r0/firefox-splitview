@@ -1,0 +1,229 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 330px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #1e1e2e;
+  color: #cdd6f4;
+  padding: 12px;
+}
+
+.header h1 {
+  font-size: 15px;
+  margin-bottom: 12px;
+  color: #89b4fa;
+}
+
+/* ── Group list ─────────────────────────────── */
+#groups-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.group-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  background: #313244;
+  border-radius: 6px;
+  gap: 8px;
+}
+
+.group-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.group-info strong {
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pane-count {
+  font-size: 11px;
+  color: #6c7086;
+}
+
+.group-actions {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.group-actions button {
+  background: #45475a;
+  border: none;
+  color: #cdd6f4;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.group-actions button:hover {
+  background: #585b70;
+}
+
+.btn-primary {
+  background: #89b4fa !important;
+  color: #1e1e2e !important;
+}
+
+.btn-primary:hover {
+  background: #74c7ec !important;
+}
+
+.btn-danger:hover {
+  background: #f38ba8 !important;
+  color: #1e1e2e !important;
+}
+
+/* ── Actions ────────────────────────────────── */
+.actions {
+  margin-bottom: 8px;
+}
+
+.actions button {
+  width: 100%;
+  background: #45475a;
+  border: 1px solid #585b70;
+  color: #cdd6f4;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.actions button:hover {
+  background: #585b70;
+}
+
+/* ── New group form ─────────────────────────── */
+.hidden {
+  display: none !important;
+}
+
+#new-group-form {
+  margin-bottom: 10px;
+  padding: 10px;
+  background: #313244;
+  border-radius: 6px;
+}
+
+#new-group-form input {
+  width: 100%;
+  background: #1e1e2e;
+  border: 1px solid #45475a;
+  color: #cdd6f4;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  outline: none;
+  margin-bottom: 8px;
+}
+
+#new-group-form input:focus {
+  border-color: #89b4fa;
+}
+
+.form-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.form-actions button {
+  flex: 1;
+  background: #45475a;
+  border: none;
+  color: #cdd6f4;
+  padding: 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.form-actions button:first-child {
+  background: #89b4fa;
+  color: #1e1e2e;
+}
+
+.form-actions button:hover {
+  opacity: 0.9;
+}
+
+/* ── Settings ───────────────────────────────── */
+.settings-section {
+  border-top: 1px solid #313244;
+  padding-top: 8px;
+}
+
+.settings-section details {
+  font-size: 12px;
+}
+
+.settings-section summary {
+  cursor: pointer;
+  color: #6c7086;
+  margin-bottom: 6px;
+}
+
+.settings-section label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 11px;
+  color: #6c7086;
+}
+
+.settings-section code {
+  color: #89b4fa;
+}
+
+.settings-section input {
+  width: 100%;
+  background: #1e1e2e;
+  border: 1px solid #45475a;
+  color: #cdd6f4;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  outline: none;
+  margin-top: 4px;
+}
+
+.settings-section button {
+  background: #45475a;
+  border: none;
+  color: #cdd6f4;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+.settings-section button:hover {
+  background: #585b70;
+}
+
+/* ── Empty state ────────────────────────────── */
+.empty {
+  text-align: center;
+  color: #6c7086;
+  padding: 20px;
+  font-size: 13px;
+}

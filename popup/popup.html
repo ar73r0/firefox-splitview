@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h1>SplitView Tabs</h1>
+  </div>
+
+  <div id="groups-list"></div>
+
+  <div class="actions">
+    <button id="new-group-btn">+ New Group</button>
+  </div>
+
+  <div id="new-group-form" class="hidden">
+    <input type="text" id="new-group-name" placeholder="Group name" />
+    <div class="form-actions">
+      <button id="create-group-btn">Create &amp; Open</button>
+      <button id="cancel-group-btn">Cancel</button>
+    </div>
+  </div>
+
+  <div class="settings-section">
+    <details>
+      <summary>Settings</summary>
+      <label>
+        Search engine URL (<code>%s</code> = query):
+        <input type="text" id="search-engine" placeholder="https://duckduckgo.com/?q=%s" />
+      </label>
+      <button id="save-settings-btn">Save</button>
+    </details>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

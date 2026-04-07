@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>SplitView</title>
+  <link rel="stylesheet" href="splitview.css">
+</head>
+<body>
+  <div id="toolbar">
+    <span id="group-name"></span>
+    <div id="toolbar-actions">
+      <div id="layout-buttons">
+        <button id="layout-grid" title="Grid layout" class="layout-btn active">⊞</button>
+        <button id="layout-cols" title="Side-by-side columns" class="layout-btn">❘❘</button>
+        <button id="layout-rows" title="Stacked rows" class="layout-btn">☰</button>
+      </div>
+      <div id="add-site-bar">
+        <input type="text" id="add-url" placeholder="Type a URL or search terms, press Enter to add a pane" spellcheck="false" />
+        <button id="add-btn" title="Add pane">+</button>
+      </div>
+    </div>
+  </div>
+  <div id="panes-container" class="layout-grid"></div>
+  <script src="splitview.js"></script>
+</body>
+</html>

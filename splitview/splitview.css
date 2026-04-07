@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #1e1e2e;
+  color: #cdd6f4;
+}
+
+/* ── Toolbar ────────────────────────────────── */
+#toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 12px;
+  background: #181825;
+  border-bottom: 1px solid #313244;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+#group-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #cdd6f4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+  flex-shrink: 0;
+}
+
+#toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+/* Layout buttons */
+#layout-buttons {
+  display: flex;
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+.layout-btn {
+  background: #313244;
+  border: 1px solid #45475a;
+  color: #cdd6f4;
+  padding: 3px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.layout-btn.active {
+  background: #585b70;
+  border-color: #89b4fa;
+  color: #89b4fa;
+}
+
+.layout-btn:hover {
+  background: #45475a;
+}
+
+/* Add-site bar */
+#add-site-bar {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+  max-width: 520px;
+}
+
+#add-url {
+  flex: 1;
+  background: #313244;
+  border: 1px solid #45475a;
+  color: #cdd6f4;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  outline: none;
+}
+
+#add-url:focus {
+  border-color: #89b4fa;
+}
+
+#add-url::placeholder {
+  color: #6c7086;
+}
+
+#add-btn {
+  background: #89b4fa;
+  color: #1e1e2e;
+  border: none;
+  padding: 4px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+#add-btn:hover {
+  background: #74c7ec;
+}
+
+/* ── Pane container & layouts ───────────────── */
+#panes-container {
+  height: calc(100% - 40px);
+  display: grid;
+  gap: 2px;
+  background: #11111b;
+  padding: 2px;
+}
+
+#panes-container.layout-grid {
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  grid-auto-rows: 1fr;
+}
+
+#panes-container.layout-cols {
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  grid-template-rows: 1fr;
+}
+
+#panes-container.layout-rows {
+  grid-auto-flow: row;
+  grid-auto-rows: 1fr;
+  grid-template-columns: 1fr;
+}
+
+/* ── Single pane ────────────────────────────── */
+.pane {
+  display: flex;
+  flex-direction: column;
+  background: #1e1e2e;
+  border-radius: 4px;
+  overflow: hidden;
+  min-width: 0;
+  min-height: 0;
+}
+
+.pane-header {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 4px;
+  background: #181825;
+  border-bottom: 1px solid #313244;
+  flex-shrink: 0;
+}
+
+.pane-url {
+  flex: 1;
+  background: #313244;
+  border: 1px solid transparent;
+  color: #bac2de;
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 12px;
+  outline: none;
+  min-width: 0;
+  font-family: inherit;
+}
+
+.pane-url:focus {
+  border-color: #89b4fa;
+  color: #cdd6f4;
+}
+
+.pane-btn {
+  background: none;
+  border: 1px solid transparent;
+  color: #6c7086;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.pane-btn:hover {
+  background: #313244;
+  color: #cdd6f4;
+}
+
+.pane-close:hover {
+  background: #f38ba8;
+  color: #1e1e2e;
+}
+
+.pane-iframe {
+  flex: 1;
+  border: none;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  background: #fff;
+}
+
+/* ── Empty state ────────────────────────────── */
+#panes-container:empty::after {
+  content: "Use the bar above to add your first site ↑";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #585b70;
+  font-size: 16px;
+  grid-column: 1 / -1;
+  padding: 60px;
+}
